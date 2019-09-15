@@ -1,1 +1,4 @@
-Welcome to the Android-Framework666 wiki!
+# Framework666框架
+
+这是我根据个人实际Android开发经验，为了解决开发Android程序时，各种项目都会大量重复需要的结构和操作而封装的一套开发框架。
+
