@@ -1,1 +1,3 @@
-sidebar test
+[Home]: Home
+[扩展]: Extension
+
