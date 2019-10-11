@@ -72,4 +72,4 @@
 
 #### 框架变更后更新AAR
 
- 直接复制新打包的AAR文件，到你的项目中替换已存在的AAR文件。如果涉及新增类和方法以及成员，你还需要Alt+F打开文件菜单→Invalidate Caches / Restart...→Invalidate and Restart 清空所有缓存并重启Android Studio。否则你可能会发现IDE没法正确提示新增类和方法以及成员的问题（但编译正常）
+ 直接复制新打包的AAR文件，到你的项目中替换已存在的AAR文件，并删除同级目录下的build文件夹。然后回到Android Studio中build→Rebuild Project 即可
