@@ -40,7 +40,7 @@
 
 2. 双击Shift键，输入**Gradle**选择**Action**中的**Gradle**，打开右侧的Gradle操作面板
 
-3. 展开framework666→Tasks→build，右键**assemble**，选择弹出菜单的第一项（有绿色箭头图标）
+3. 展开framework666→Tasks→other，右键**assemble**Release，选择弹出菜单的第一项（有绿色箭头图标）
 
 4. 等待打包
 
